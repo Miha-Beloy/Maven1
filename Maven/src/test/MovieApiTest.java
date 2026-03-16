@@ -1,6 +1,5 @@
 package test;
 
-
 import model.Movie;
 import server.ErrorResponse;
 import server.MovieServer;
