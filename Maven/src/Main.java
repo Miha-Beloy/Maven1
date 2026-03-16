@@ -1,5 +1,3 @@
-
-
 import server.MovieServer;
 import java.io.IOException;
 
